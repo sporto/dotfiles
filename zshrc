@@ -30,3 +30,8 @@ export PATH="$PATH:/Applications/WezTerm.app/Contents/MacOS"
 
 # opencode
 export PATH=/Users/sebastian/.opencode/bin:$PATH
+
+# Just auto completions
+fpath=(~/.zsh/completions $fpath)
+autoload -U compinit
+compinit
