@@ -90,4 +90,15 @@
       "cmd-y": "agent::ToggleFocus"
     }
   },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-?": "agent::ToggleFocus"
+    }
+  },
+  {
+    "bindings": {
+      "cmd-y": "agent::Toggle"
+    }
+  }
 ]
